@@ -1,0 +1,19 @@
+src/runtime-rs/crates/hypervisor/src/qemu/cmdline_generator.rs
+  s_30f57ba05c81c8::t_d8abc42640a783 3386-3387,3391,4194-4221
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "5a006e80006fd7a2f3756606490dd9fee97c58cd",
+  "prompts": {},
+  "sessions": {
+    "s_30f57ba05c81c8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e3b6-7e9f-7662-8087-46855190a967",
+        "model": "unknown"
+      },
+      "human_author": "pennzhangpeng <pennzhangpeng@didiglobal.com>"
+    }
+  }
+}
