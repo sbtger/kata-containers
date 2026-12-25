@@ -1,0 +1,23 @@
+src/runtime/pkg/govmm/qemu/qemu.go
+  s_61a626039eb330::t_86f234e26114f4 2852-2854,3374-3376
+src/runtime/pkg/govmm/qemu/qemu_test.go
+  s_61a626039eb330::t_19fe1a226c0d59 743-753
+src/runtime/virtcontainers/qemu.go
+  s_61a626039eb330::t_4ab1c74465ca7a 1057-1058
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "5fbbd14d672f79b71263268c3d8038f1a271f9ca",
+  "prompts": {},
+  "sessions": {
+    "s_61a626039eb330": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2aae8-8d1f-70d0-b036-d5fb2913e889",
+        "model": "unknown"
+      },
+      "human_author": "pennzhangpeng <pennzhangpeng@didiglobal.com>"
+    }
+  }
+}
