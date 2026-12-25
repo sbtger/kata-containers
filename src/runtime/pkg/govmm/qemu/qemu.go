@@ -2849,6 +2849,9 @@ type Memory struct {
 	// Path is the file path of the memory device. It points to a local
 	// file path used by FileBackedMem.
 	Path string
+
+	// ReadOnly keeps guest RAM writable on a read-only file (QEMU >= 8.2).
+	ReadOnly bool
 }
 
 // Kernel is the guest kernel configuration structure.
@@ -3368,6 +3371,9 @@ func (config *Config) appendMemoryKnobs() {
 		numaMemParam = "node,memdev=" + dimmName
 	} else if config.Knobs.FileBackedMem && config.Memory.Path != "" {
 		objMemParam = "memory-backend-file,id=" + dimmName + ",size=" + config.Memory.Size + ",mem-path=" + config.Memory.Path
+		if config.Memory.ReadOnly {
+			objMemParam += ",readonly=on,rom=off"
+		}
 		numaMemParam = "node,memdev=" + dimmName
 	} else {
 		objMemParam = "memory-backend-ram,id=" + dimmName + ",size=" + config.Memory.Size

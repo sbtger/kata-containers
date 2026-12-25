@@ -1054,6 +1054,8 @@ func (q *qemu) setupTemplate(knobs *govmmQemu.Knobs, memory *govmmQemu.Memory) g
 
 		if q.config.BootFromTemplate {
 			incoming.MigrationType = govmmQemu.MigrationDefer
+			var fs unix.Statfs_t
+			memory.ReadOnly = unix.Statfs(memory.Path, &fs) == nil && fs.Flags&unix.ST_RDONLY != 0
 		}
 	}
 

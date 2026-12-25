@@ -740,6 +740,17 @@ func TestAppendMemoryFileBackedMem(t *testing.T) {
 	testConfigAppend(conf, knobs, memString+" "+knobsString, t)
 }
 
+func TestAppendMemoryReadOnlyTemplate(t *testing.T) {
+	conf := &Config{
+		Memory: Memory{Size: "1G", Path: "template", ReadOnly: true},
+		Knobs:  Knobs{FileBackedMem: true},
+	}
+	conf.appendMemoryKnobs()
+	if got := conf.qemuParams[1]; got != "memory-backend-file,id=dimm1,size=1G,mem-path=template,readonly=on,rom=off" {
+		t.Fatalf("unexpected template memory backend: %s", got)
+	}
+}
+
 func TestAppendMemoryFileBackedMemPrealloc(t *testing.T) {
 	conf := &Config{
 		Memory: Memory{
