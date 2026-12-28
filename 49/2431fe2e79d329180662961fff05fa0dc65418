@@ -1,0 +1,19 @@
+src/runtime-rs/crates/hypervisor/src/device/device_manager.rs
+  s_c8cc75f21182ff::t_92a0f9cbc8f098 43-45,992-1003
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.10",
+  "base_commit_sha": "492431fe2e79d329180662961fff05fa0dc65418",
+  "prompts": {},
+  "sessions": {
+    "s_c8cc75f21182ff": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a296ac-0a92-7833-8514-fb1e4b73da41",
+        "model": "unknown"
+      },
+      "human_author": "pennzhangpeng <pennzhangpeng@didiglobal.com>"
+    }
+  }
+}
